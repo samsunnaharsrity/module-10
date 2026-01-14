@@ -1,0 +1,80 @@
+
+*{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+/* nav-sec */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 30px 200px;
+}
+.navbar h2{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.navbar ul{
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.navbar ul img{
+    width: 24px;
+}
+li a{
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: black;
+    align-items: center;
+} 
+ul li{
+    display: inline-flex;
+    margin-right: 20px;
+}
+/* hero-sec */
+.hero-container{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 200px;
+}
+.hero-info{
+    max-width: 582px;
+    margin-top: 120px;
+    margin-left: 0px;
+}
+.hero-info h1{
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 0px;
+}
+.hero-info p{
+    margin-top: 0px;
+    max-width: 505px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #3A3A3A;
+}
+
+.btn{
+    color: #FFFFFF;
+    background-color: #E02C6D;
+    display: inline-flex;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 5px 20px;
+    border-radius: 30px;
+    border: none;
+}
+.circle{
+    margin-top: 50px;
+    max-width: 420px;
+    height: auto;
+    position: absolute;
+}
+.camera{
+    margin-top: 50px;
+    position: relative;
+}
