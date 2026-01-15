@@ -78,3 +78,121 @@ ul li{
     margin-top: 50px;
     position: relative;
 }
+/* sponser-sec */
+#sponser{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.sponser-container{
+    border: 2px solid rgb(255, 252, 252);
+    align-items: center;
+    max-width: 1150px;
+    background-color: #fcf5f5;
+}
+.sponser-container img{
+    padding: 15px 30px;
+    
+    
+}
+/* popular collection */
+#popular-collection{
+    width: 100%;
+}
+.popular-collection-container h2{
+    margin-top: 100px;
+    justify-content: center;
+    text-align: center;
+}
+.popular-collection-info{
+    max-width: 850px;
+    display: grid;
+    gap: 20px;
+    margin: 30px 360px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.popular-collection-details{
+    border: 1px solid black ;
+    text-align: left;
+    padding: 10px;
+    height: 280px;
+    width: 250px;
+    margin-left: 24px;
+    line-height: 15px;
+}
+.popular-collection-details p{
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #787885;
+}
+.popular-collection-details img{
+    height: 160px;
+    width: 250px;
+    border-radius: 8px;
+}
+.para{
+    margin: 20px;
+    /* border: 2px solid black; */
+    display: inline-flex;
+    color: #E02C6D;
+}
+/* feature product */
+.product-container{
+    display: flex;
+    width:80% ;
+    margin: 40px 266px;
+    gap: 70px;
+}
+.product-container h2{
+    font-size: 2.55rem;
+    font-weight: 700;
+    max-width: 850px;
+    height: auto;
+    line-height: 24px;
+}
+.product-container p{
+    line-height: 24px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    max-width: 510px;
+    height: auto;
+}
+.product-btn{
+    display: inline-flex;
+    color: #FFFFFF;
+    background-color: #E02C6D;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 5px 20px;
+    border: none;
+
+}
+.product-btn img{
+    filter: grayscale(100%);
+}
+/* footer */
+.footer-container{
+    text-align: center;
+    background-color: rgb(9, 9, 52);
+    padding: 30px;
+}
+.footer-info h2{
+    color: #FFFFFF;
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 10px;
+}
+.footer-info p{
+    color: #FFFFFF;
+    line-height: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+.footer-container img{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
